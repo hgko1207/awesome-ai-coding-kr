@@ -29,7 +29,7 @@ _작업을 받아 스스로 코드를 읽고 쓰고 실행하는 자율 에이�
 
 | 도구 | 한 줄 평 | 평가 | ⭐ | 상태 |
 |---|---|---|---|---|
-| [Claude Code](https://www.anthropic.com/claude-code) ✅ 🔥 | VSCode에 붙여 매일 쓰는 주력. 플랜 짜기·아이디어 생성·바이브코딩에 특히 강하다. | ★★★★★ | 157.3k | 🟢 |
+| [Claude Code](https://www.anthropic.com/claude-code) ✅ 🔥 | VSCode에 붙여 매일 쓰는 주력. 플랜 짜기·아이디어 생성·바이브코딩에 특히 강하다. | ★★★★★ | 157.4k | 🟢 |
 | [Google Antigravity](https://antigravity.google) ✅ | 구글의 에이전트형 IDE. 깔아서 써봤는데 가능성은 보이지만 아직 손에 익진 않았다. | ★★★☆☆ | — |  |
 | [Cursor](https://www.cursor.com) 🔥 | VSCode 기반 AI 에디터. 에이전트 모드와 탭 자동완성으로 가장 널리 쓰임. | 미사용 | — |  |
 | [Devin](https://devin.ai) 🔥 | Cognition이 만든 자율 SW 엔지니어. 작업을 통째로 맡기는 클라우드 에이전트. | 미사용 | — |  |
@@ -81,7 +81,7 @@ _PR·커밋을 자동으로 리뷰하는 도구_
 | 도구 | 한 줄 평 | 평가 | ⭐ | 상태 |
 |---|---|---|---|---|
 | [CodeRabbit](https://www.coderabbit.ai) 🔥 | PR을 자동으로 읽고 라인별 리뷰 코멘트를 다는 도구. 깃허브/깃랩 연동. | 미사용 | — |  |
-| [Qodo](https://www.qodo.ai) | 구 CodiumAI. PR 리뷰와 테스트 생성에 특화. 오픈소스 PR-Agent도 제공한다. | 미사용 | 16.7k | 🟢 |
+| [Qodo](https://www.qodo.ai) | 구 CodiumAI. PR 리뷰와 테스트 생성에 특화. 오픈소스 PR-Agent도 제공한다. | 미사용 | 16.8k | 🟢 |
 | [Greptile](https://www.greptile.com) | 코드베이스 전체 맥락을 이해해 PR을 리뷰하는 도구. 큰 저장소에 강하다. | 미사용 | — |  |
 
 ## MCP 서버
