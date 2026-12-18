@@ -34,7 +34,7 @@ _작업을 받아 스스로 코드를 읽고 쓰고 실행하는 자율 에이�
 | [Cursor](https://www.cursor.com) 🔥 | VSCode 기반 AI 에디터. 에이전트 모드와 탭 자동완성으로 가장 널리 쓰임. | 미사용 | — |  |
 | [Devin](https://devin.ai) 🔥 | Cognition이 만든 자율 SW 엔지니어. 작업을 통째로 맡기는 클라우드 에이전트. | 미사용 | — |  |
 | [Windsurf](https://windsurf.com) 🔥 | Cascade 에이전트를 내장한 AI 에디터. Cursor의 주요 경쟁자. | 미사용 | — |  |
-| [OpenHands](https://www.all-hands.dev) | 구 OpenDevin. 샌드박스에서 자율로 코드를 작성·실행하는 오픈소스 에이전트. | 미사용 | 95.7k | 🟢 |
+| [OpenHands](https://www.all-hands.dev) | 구 OpenDevin. 샌드박스에서 자율로 코드를 작성·실행하는 오픈소스 에이전트. | 미사용 | 95.8k | 🟢 |
 
 ## 앱 빌더 (설명→앱)
 
@@ -55,7 +55,7 @@ _터미널에서 쓰는 AI 코딩 도구_
 | 도구 | 한 줄 평 | 평가 | ⭐ | 상태 |
 |---|---|---|---|---|
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) ✅ 🔥 | 무료 한도가 넉넉하고, 검색·리서치 작업에 특히 좋았다. 터미널에서 가볍게 굴리기 괜찮다. | ★★★★☆ | 110.0k | 🟢 |
-| [OpenAI Codex CLI](https://developers.openai.com/codex) 🔥 | OpenAI 공식 터미널 코딩 에이전트. Claude Code의 OpenAI 진영 대응. | 미사용 | 138.8k | 🟢 |
+| [OpenAI Codex CLI](https://developers.openai.com/codex) 🔥 | OpenAI 공식 터미널 코딩 에이전트. Claude Code의 OpenAI 진영 대응. | 미사용 | 139.0k | 🟢 |
 | [Aider](https://aider.chat) 🔥 | 터미널에서 git과 짝지어 작동하는 페어 프로그래밍 CLI. 모델 선택 자유로움. | 미사용 | 50.5k | ⚠️ 오래됨 |
 | [Warp](https://www.warp.dev) 🔥 | AI를 내장한 현대적 터미널. 명령어 추천과 에이전트 모드를 지원한다. | 미사용 | — |  |
 | [Goose](https://block.github.io/goose) | Block(스퀘어)이 만든 오픈소스 에이전트. MCP 기반 확장이 자유로움. | 미사용 | 57.8k | 🟢 |
@@ -90,7 +90,7 @@ _Model Context Protocol 서버 — 에이전트에 도구·데이터를 연결_
 
 | 도구 | 한 줄 평 | 평가 | ⭐ | 상태 |
 |---|---|---|---|---|
-| [MCP Servers (공식 모음)](https://modelcontextprotocol.io) 🔥 | Model Context Protocol 공식 레퍼런스 서버 모음. 에이전트에 도구·데이터 연결. | 미사용 | 92.9k | 🟢 |
+| [MCP Servers (공식 모음)](https://modelcontextprotocol.io) 🔥 | Model Context Protocol 공식 레퍼런스 서버 모음. 에이전트에 도구·데이터 연결. | 미사용 | 93.0k | 🟢 |
 
 ## 프롬프트 / 스킬 / 룰
 
@@ -98,7 +98,7 @@ _프롬프트·스킬·룰 모음과 관련 자원_
 
 | 도구 | 한 줄 평 | 평가 | ⭐ | 상태 |
 |---|---|---|---|---|
-| [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) 🔥 | Cursor용 .cursorrules 규칙 모음. 프로젝트별 AI 동작을 손쉽게 세팅한다. | 미사용 | 41.2k | ⚠️ 오래됨 |
+| [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) 🔥 | Cursor용 .cursorrules 규칙 모음. 프로젝트별 AI 동작을 손쉽게 세팅한다. | 미사용 | 41.3k | ⚠️ 오래됨 |
 
 # 📚 학습 자료 & 가이드
 
