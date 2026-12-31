@@ -1,0 +1,21 @@
+id: 9routerx
+name: 9RouterX
+repo: yanstd888/9routerx
+homepage: https://9routerx.yanstd.dev
+category: cli
+tags: [llm-gateway, proxy, open-source, self-hosted, go]
+pricing: open-source
+platform: [macos, windows, linux]
+
+tried: false
+rating: null
+popular: false
+
+status: active
+stars: 419
+last_commit: "2026-12-25"
+fetched_at: "2026-12-26T00:00:00.000Z"
+
+review:
+  ko:
+    blurb: "Go 단일 바이너리 셀프호스팅 LLM 게이트웨이. OpenAI·Anthropic·Gemini 프로토콜 변환, 248개 무료 모델, 페일오버와 컨텍스트 압축으로 Claude Code·Cursor·Cline 토큰 절감."
